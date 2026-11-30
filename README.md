@@ -1,90 +1,53 @@
-👋 Hello, I'm Ibrar Ali
-Software Engineer | Enterprise Solutions 
+<h1 align="center">Hi, I'm Ibrar Ali 👋</h1>
+<h3 align="center">Software Engineer | ERP & CRM Developer | Database Administrator</h3>
 
-Building Scalable Solutions for a Smarter Tomorrow.
+<p align="center">
+  <a href="https://ibrarali.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-ibrarali.netlify.app-12263F?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/ibrarali-softwareengineer/"><img src="https://img.shields.io/badge/LinkedIn-Ibrar%20Ali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:ibrarali.se@gmail.com"><img src="https://img.shields.io/badge/Email-ibrarali.se@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-I am an IT Professional and Software Developer focused on building scalable enterprise applications, business solutions, and technology-driven systems.
+---
 
-My expertise includes Microsoft Dynamics 365 CRM & ERP, .NET development, C#, SQL Server, database administration, Power BI, and enterprise IT solutions.
+## 👨‍💻 About Me
 
-I enjoy transforming business requirements into reliable, maintainable, and scalable software solutions.
+Software Engineering graduate (Iqra University, Karachi) with 3+ years of experience in **.NET application development, ERP/CRM solutions, database administration and IT infrastructure**.
 
-🚀 About Me
-💻 Software Engineer with a focus on enterprise application development.
-🏢 Interested in CRM, ERP, and business process automation.
-⚙️ Experienced with Microsoft technologies and database solutions.
-📊 Interested in business intelligence and data-driven decision-making.
-🌐 Focused on scalable software architecture and API development.
-🤝 Open to collaboration, innovative projects, and professional opportunities.
-🛠️ Technology Stack
-Programming & Development
+- 🏢 Currently working as a **Database Administrator** at Kataria Associates Group (Punjab Cash & Carry), handling server administration, SQL Server databases, backups and monitoring.
+- 🔧 Previously worked on CRM and ERP applications at **BMC Group** and **Oceanic Star Line (OSL)**.
+- 🏅 **Microsoft 365 Certified:** Copilot and Agent Administration Fundamentals (AB-900).
+- 📚 Completed Microsoft Dynamics 365 ERP (Technical & Functional) training at MAJU, Karachi.
 
-!C# !.NET !ASP.NET Core !JavaScript
+## 🛠️ Tech Stack
 
-Microsoft Business Technologies
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Dynamics 365](https://img.shields.io/badge/Dynamics%20365-002050?style=flat-square&logo=dynamics365&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-!Dynamics 365 !Power BI !Microsoft 365
+| Area | Skills |
+|---|---|
+| **Backend & Web** | C#, ASP.NET Core MVC, ASP.NET MVC, Web API, Entity Framework, ADO.NET, JavaScript, HTML, CSS |
+| **Databases** | SQL Server, Oracle, stored procedures, backup & recovery |
+| **ERP / CRM** | Microsoft Dynamics 365, SmartTech ERP, workflow automation, Power Platform |
+| **Infrastructure** | Server administration, monitoring, installations, LAN and remote support |
 
-Database & Infrastructure
+## 🚀 Featured Projects
 
-!SQL Server !Git !GitHub
+| Project | Description | Live |
+|---|---|---|
+| **AuctiSafe** | Online bidding system with English, Dutch and Reserve auctions, real-time bidding, seller feedback and fraud reporting (ASP.NET MVC, SQL Server) | [Open](https://auctisafe.runasp.net/) |
+| **TaleemCloudERP** | School ERP with role-based dashboards for administrators, principals, teachers and students | [Open](https://taleemclouderp.runasp.net/) |
+| **Server Monitoring System** | Internal IT reporting and monitoring portal with secure sign-in for server and infrastructure operations | [Open](https://servermoniteringsystem.runasp.net/) |
 
-💼 Core Expertise
-Domain	Focus Areas
-Software Engineering	C#, .NET Core, ASP.NET Core
-Enterprise Solutions	Business Applications, System Integration
-CRM & ERP	Microsoft Dynamics 365
-Database Management	SQL Server, Database Administration
-Business Intelligence	Power BI, Reporting, Analytics
-Infrastructure	Server Monitoring, IT Operations
-Application Development	Web Applications, REST APIs
-📌 Featured Projects
+## 🤝 Let's Connect
 
-Here are the areas I am showcasing through practical development projects:
-
-1. Enterprise CRM Solution
-
-Customer relationship management, lead tracking, customer data, and business workflows.
-
-2. ERP Management System
-
-Business operations, inventory management, purchasing, sales, and reporting.
-
-3. ASP.NET Core Web API
-
-RESTful API development, authentication, data management, and integrations.
-
-4. Power BI Business Intelligence
-
-Interactive dashboards, business reporting, and data visualization.
-
-5. Personal Portfolio Website
-
-A professional platform showcasing my skills, projects, and experience.
-
-Project descriptions will be updated with implementation details, screenshots, and live demonstrations as the projects are completed.
-🎯 Current Professional Interests
-Enterprise Software Architecture
-Advanced .NET Development
-Microsoft Dynamics 365 Solutions
-Cloud-Based Business Applications
-API Development & System Integration
-Database Optimization
-Business Intelligence & Analytics
-📈 My Development Philosophy
-Build solutions that solve real business problems.
-Write clean, maintainable, and reusable code.
-Prioritize scalability, performance, and security.
-Keep learning and exploring modern technologies.
-Believe in continuous improvement and collaboration.
-🤝 Let's Connect
-
-I am interested in connecting with software engineers, technology professionals, businesses, and developers worldwide.
-
-GitHub: @ibrarali99
-LinkedIn: Add your LinkedIn URL here
-Portfolio: Add your portfolio URL here
-Email: Add your professional email here
-⭐ Building Scalable Solutions for a Smarter Tomorrow
-
-Thanks for visiting my GitHub profile. Feel free to explore my repositories and connect!
+I am open to professional connections and project discussions. Reach me through my [portfolio](https://ibrarali.netlify.app/), [LinkedIn](https://www.linkedin.com/in/ibrarali-softwareengineer/) or [email](mailto:ibrarali.se@gmail.com).
