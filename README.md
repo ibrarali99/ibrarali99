@@ -15,7 +15,7 @@ Software Engineering graduate (Iqra University, Karachi) with 3+ years of experi
 
 - 🏢 Currently working as a **Database Administrator** at Kataria Associates Group (Punjab Cash & Carry), handling server administration, SQL Server databases, backups and monitoring.
 - 🔧 Previously worked on CRM and ERP applications at **BMC Group** and **Oceanic Star Line (OSL)**.
-- 🏅 **Microsoft 365 Certified:** Copilot and Agent Administration Fundamentals (AB-900).
+- 🏅 **Microsoft 365 Certified:** Copilot and Agent Administration Fundamentals (AB-900) · [View credential](https://learn.microsoft.com/en-us/users/ibrarali-4376/credentials/5f21fb1d54dd0519)
 - 📚 Completed Microsoft Dynamics 365 ERP (Technical & Functional) training at MAJU, Karachi.
 
 ## 🛠️ Tech Stack
